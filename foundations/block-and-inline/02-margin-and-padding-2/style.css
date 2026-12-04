@@ -19,4 +19,5 @@ body {
 button {
   background: white;
   display: block;
+  padding: 8px 20px;
 }
