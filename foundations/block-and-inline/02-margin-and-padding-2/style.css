@@ -13,8 +13,10 @@ body {
 .content,
 .button-container {
   background: dodgerblue;
+  font-size: 16px;
 }
 
 button {
   background: white;
+  display: block;
 }
