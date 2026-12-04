@@ -7,6 +7,7 @@ body {
   width: 400px;
   background: white;
   margin: 16px auto;
+  padding: 8px;
 }
 
 .title,
@@ -14,6 +15,7 @@ body {
 .button-container {
   background: dodgerblue;
   font-size: 16px;
+  padding: 8px;
 }
 
 button {
