@@ -42,6 +42,9 @@ body {
   border: 1px solid #eee;
   box-shadow: 2px 4px 16px rgba(0,0,0,.06);
   border-radius: 4px;
+  /* Additions */
+  padding: 16px;
+  width: 300px;
 }
 
 /* Additions */
@@ -62,4 +65,12 @@ ul{
   list-style-type: none;
   padding: 0;
   margin: 0;
+}
+
+.content{
+  padding: 48px;
+  display: flex;
+  flex-flow: wrap;
+  gap: 24px;
+
 }
