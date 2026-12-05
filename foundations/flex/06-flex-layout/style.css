@@ -24,3 +24,16 @@ input {
   padding: 8px 24px;
   width: 400px;
 }
+ul {
+  list-style-type: none; /* Removes the bullets */
+  padding: 0;            /* Removes default left indentation */
+  margin: 0;             /* Removes default top/bottom spacing */
+}
+a {
+  text-decoration: none;
+  color: #666; /* Matches the surrounding text color */
+}
+
+.footer{
+  background-color: #eeeeee;
+}
