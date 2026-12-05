@@ -79,8 +79,9 @@ button.cancel {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  margin-bottom: 8px;
 }
 
 .text{
-  margin: 16px 0;
+  margin-bottom: 16px;
 }
