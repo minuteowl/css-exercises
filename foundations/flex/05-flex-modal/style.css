@@ -52,13 +52,13 @@ body {
   justify-content: center;
   border: 1px solid #eee;
   padding: 0;
+  flex-shrink: 0;
 }
 
 button {
   cursor: pointer;
   padding: 8px 16px;
   border-radius: 8px;
-  flex-shrink: 0;
 }
 
 button.continue {
@@ -78,4 +78,8 @@ button.cancel {
   font-size: 20px;
   display: flex;
   justify-content: space-between;
+}
+
+.text{
+  margin: 16px 0;
 }
