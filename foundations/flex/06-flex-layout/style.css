@@ -34,6 +34,18 @@ a {
   color: #666; /* Matches the surrounding text color */
 }
 
+.header,
+.footer{
+  display: flex;
+  justify-content: space-between;
+}
+
 .footer{
   background-color: #eeeeee;
+}
+
+.left-links,
+.right-links{
+  display: flex;
+  gap: 8px;
 }
